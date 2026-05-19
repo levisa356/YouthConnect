@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+<meta charset="UTF-8">
+<title>Evente</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<div class="container navbar">
+  <h3>YouthConnect</h3>
+
+  <nav class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="events.html">Evente</a>
+
+    <button class="btn" onclick="toggleTheme()">🌙 Mode</button>
+  </nav>
+</div>
+</header>
+
+<section class="section container">
+
+<h2>Evente</h2>
+
+<input id="search" onkeyup="searchEvents()" placeholder="Kërko evente...">
+
+<table class="table">
+<tr><th>Event</th><th>Kategori</th></tr>
+
+<tr class="event-row"><td>Workshop</td><td>Edukativ</td></tr>
+<tr class="event-row"><td>Sport Day</td><td>Sport</td></tr>
+<tr class="event-row"><td>Mental Health</td><td>Mirëqenie</td></tr>
+
+</table>
+
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>

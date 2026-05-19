@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>TIK - YouthConnect</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="container navbar">
+    <div class="logo">Youth<span>Connect</span></div>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="events.html">Evente</a>
+      <a href="opportunities.html">Mundësi</a>
+      <a href="wellbeing.html">Mirëqenie</a>
+      <a href="quiz.html">Quiz</a>
+      <a href="apply.html">Apliko</a>
+      <a href="tik.html">TIK</a>
+      <a href="about.html">Rreth Nesh</a>
+    </nav>
+  </div>
+</header>
+
+<section class="section">
+  <div class="container">
+    <div class="section-title">
+      <div>
+        <h2>💻 Tema të TIK-ut të përfshira në këtë projekt</h2>
+        <p>Kjo faqe tregon lidhjen e website-it me temat e zhvilluara gjatë vitit.</p>
+      </div>
+    </div>
+
+    <div class="cards">
+      <div class="card">
+        <h3>HTML & CSS</h3>
+        <p>Ndërtimi i strukturës së faqeve, formatimi i tekstit, tabelave, listave dhe dizajni modern.</p>
+      </div>
+
+      <div class="card">
+        <h3>Dreamweaver / WYSIWYG</h3>
+        <p>Programet WYSIWYG mundësojnë krijimin e faqeve web pa kodim të plotë manual.</p>
+      </div>
+
+      <div class="card">
+        <h3>Statike vs Dinamike</h3>
+        <p>Faqet si Home janë statike, ndërsa quiz dhe aplikimi janë dinamike.</p>
+      </div>
+
+      <div class="card">
+        <h3>JavaScript</h3>
+        <p>Përdoret për quiz, efekte dinamike dhe funksione interaktive në website.</p>
+      </div>
+
+      <div class="card">
+        <h3>PHP</h3>
+        <p>Përdoret për përpunimin e formularit të aplikimit dhe ruajtjen e të dhënave.</p>
+      </div>
+
+      <div class="card">
+        <h3>Algoritmika</h3>
+        <p>Logjika e quiz-it dhe regjistrimit bazohet në algoritme dhe degëzime.</p>
+      </div>
+
+      <div class="card">
+        <h3>C++</h3>
+        <p>Konceptet e variablave, cikleve dhe degëzimeve përdoren si bazë logjike në programim.</p>
+      </div>
+
+      <div class="card">
+        <h3>Scratch</h3>
+        <p>Mund të krijohet një lojë e thjeshtë edukative për të rinjtë si projekt shtesë.</p>
+      </div>
+
+      <div class="card">
+        <h3>Java</h3>
+        <p>Konceptet e OOP dhe programimit Java lidhen me zhvillimin e aplikacioneve të mëdha.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <p>© 2026 YouthConnect Albania</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
